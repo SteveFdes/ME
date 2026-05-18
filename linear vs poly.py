@@ -36,6 +36,8 @@ for i, degree in enumerate(degrees):
     
     title = f"Degree {degree}"
     plt.title(title)
+    plt.xlabel("Median Income")
+    plt.ylabel("House Value")
     plt.ylim(0, 6)
     plt.legend()
 
